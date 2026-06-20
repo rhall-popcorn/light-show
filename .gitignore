@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+beats.json
+LightShow/*.mp3
+LightShow/*.wav
